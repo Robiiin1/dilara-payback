@@ -5,7 +5,14 @@
     "whatsapp": "",
     "email": ""
   },
-  "verlauf": [],
+  "verlauf": [
+    {
+      "datum": "2026-12-03",
+      "text": "Türchen 2: Schreib mir drei Dinge, die du gut an mir findest.",
+      "punkte": 5,
+      "tuer": 2
+    }
+  ],
   "aufgaben": [
     {
       "tag": 1,
