@@ -17,6 +17,12 @@
       "text": "Türchen 3: Erzähl mir von deinem lustigsten Kunden des Tages bei dm.",
       "punkte": 10,
       "tuer": 3
+    },
+    {
+      "datum": "2026-12-04",
+      "text": "Türchen 4: Schick mir ein Foto von deinem Red Bull in der Pause.",
+      "punkte": 5,
+      "tuer": 4
     }
   ],
   "aufgaben": [
