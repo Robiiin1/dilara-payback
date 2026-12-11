@@ -41,6 +41,12 @@
       "text": "Türchen 10: Erzähl mir einen Witz, auch wenn er schlecht ist.",
       "punkte": 5,
       "tuer": 10
+    },
+    {
+      "datum": "2026-12-11",
+      "text": "Eingelöst: 10 Minuten Fußmassage",
+      "punkte": -30,
+      "praemie": "10 Minuten Fußmassage"
     }
   ],
   "aufgaben": [
