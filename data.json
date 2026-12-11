@@ -29,6 +29,12 @@
       "text": "Türchen 6: Nikolaus! Heute gibt es Punkte geschenkt.",
       "punkte": 15,
       "tuer": 6
+    },
+    {
+      "datum": "2026-12-11",
+      "text": "Türchen 8: Fotografiere etwas Weihnachtliches mit deiner Kamera.",
+      "punkte": 5,
+      "tuer": 8
     }
   ],
   "aufgaben": [
