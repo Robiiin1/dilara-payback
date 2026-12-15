@@ -47,6 +47,11 @@
       "text": "Eingelöst: 10 Minuten Fußmassage",
       "punkte": -30,
       "praemie": "10 Minuten Fußmassage"
+    },
+    {
+      "datum": "2026-12-15",
+      "text": "teilaufgabe",
+      "punkte": 5
     }
   ],
   "aufgaben": [
