@@ -63,6 +63,12 @@
       "text": "Türchen 24: Frohe Weihnachten! Heute gibt es Punkte geschenkt.",
       "punkte": 30,
       "tuer": 24
+    },
+    {
+      "datum": "2026-12-29",
+      "text": "Eingelöst: Du darfst deine kalten Füße an mir wärmen, ohne dass ich meckere",
+      "punkte": -10,
+      "praemie": "Du darfst deine kalten Füße an mir wärmen, ohne dass ich meckere"
     }
   ],
   "aufgaben": [
